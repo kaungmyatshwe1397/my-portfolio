@@ -25,7 +25,7 @@ import {
   Code2,
   TrendingUp,
 } from "lucide-react";
-import { githubFallback } from "@/lib/seed-data";
+import { githubFallback } from "@/data/seed-data";
 import type {
   GitHubProfile,
   GitHubRepo,

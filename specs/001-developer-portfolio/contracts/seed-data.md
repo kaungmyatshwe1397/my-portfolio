@@ -5,29 +5,35 @@
 
 ## Overview
 
-Seed data provides static fallback content and initial portfolio information. It is stored as typed TypeScript constants in `src/lib/seed-data.ts`. This data is used for:
+Seed data provides static fallback content and initial portfolio information. It is stored as typed TypeScript constants in `src/data/`. This data is used for:
 
 1. Profile, projects, and tech stack display (always)
 2. GitHub data fallback when API is unavailable
 
+## File Structure
+
+- `src/data/profile.ts` — Single source of truth for user profile data
+- `src/data/seed-data.ts` — Technologies and GitHub fallback data
+
 ## Exported Constants
 
-### `profile: Profile`
+### `profile: Profile` (from `src/data/profile.ts`)
 
-Developer's personal information and social links.
+Developer's personal information and social links. This is the single source of truth — all components import profile data from here.
 
 ```typescript
 export const profile: Profile = {
   name: "Kaung Myat Shwe",
   title: "Full Stack Developer",
   bio: "Passionate about building modern web applications...",
-  avatar: "/images/avatar.jpg",
-  email: "kaungmyatshwe@example.com",
+  avatar: "/images/profilePic.jpg",
+  email: "kaungmyatshwe1@gmail.com",
   location: "Myanmar",
   social: {
-    github: "https://github.com/kaung-myat-shwe",
-    linkedin: "https://linkedin.com/in/kaungmyatshwe",
+    github: "https://github.com/kaungmyatshwe1397",
+    linkedin: "https://linkedin.com/in/kaungmyat-shwe-017a6a363",
     twitter: "https://twitter.com/kaungmyatshwe",
+    website: "https://kaungmyatshwe1397.vercel.app",
   },
 };
 ```
@@ -98,16 +104,17 @@ export const githubFallback: GitHubProfile = {
 ## Usage Pattern
 
 ```typescript
-import { profile, projects, technologies } from "@/lib/seed-data";
+// Profile — single source of truth
+import { profile } from "@/data/profile";
 
-// Always use seed data for profile/projects/tech stack
+// Technologies and GitHub fallback
+import { technologies, githubFallback } from "@/data/seed-data";
+
+// Always use seed data for profile/tech stack
 // Use GitHub API for real-time data, fall back to githubFallback on error
 ```
 
 ## Customization
 
-The developer updates `seed-data.ts` directly to:
-- Add/remove projects
-- Update profile information
-- Modify tech stack
-- Change display order
+- Update `src/data/profile.ts` to change profile information
+- Update `src/data/seed-data.ts` to modify tech stack or GitHub fallback data

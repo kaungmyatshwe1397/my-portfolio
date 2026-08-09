@@ -4,7 +4,7 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { technologies } from "@/lib/seed-data";
+import { technologies } from "@/data/seed-data";
 import { Marquee } from "@/components/ui/marquee";
 import { Code } from "lucide-react";
 
