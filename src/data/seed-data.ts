@@ -1,23 +1,7 @@
 // Static seed data for the portfolio
 // This data is used as fallback when GitHub API is unavailable
 
-import type { Profile, Technology } from "./types";
-
-// Developer profile information
-export const profile: Profile = {
-  name: "Kaung Myat Shwe",
-  title: "Full Stack Developer",
-  bio: "Passionate about building modern web applications with clean code and great user experiences. I love working with React, Next.js, and exploring new technologies.",
-  avatar: "/images/profilePic.jpg",
-  email: "kaungmyatshwe1@gmail.com",
-  location: "Myanmar",
-  social: {
-    github: "https://github.com/kaungmyatshwe1397",
-    linkedin: "https://linkedin.com/in/kaungmyat-shwe-017a6a363",
-    twitter: "https://twitter.com/kaungmyatshwe",
-    website: "https://kaungmyatshwe1397.vercel.app",
-  },
-};
+import type { Technology } from "@/lib/types";
 
 // Technology stack
 export const technologies: Technology[] = [

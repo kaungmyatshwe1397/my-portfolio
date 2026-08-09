@@ -1,7 +1,7 @@
 // GitHub API client with caching and fallback
 
 import type { GitHubProfile, GitHubRepo, GitHubEvent, ProjectRepo, ContributionCalendar, PinnedRepo } from "./types";
-import { githubFallback } from "./seed-data";
+import { githubFallback } from "@/data/seed-data";
 
 // GitHub API base URL
 const GITHUB_API = "https://api.github.com";

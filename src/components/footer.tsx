@@ -4,7 +4,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowUp } from "lucide-react";
-import { profile } from "@/lib/seed-data";
+import { profile } from "@/data/profile";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();

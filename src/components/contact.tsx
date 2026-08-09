@@ -5,7 +5,7 @@
 import { motion } from "framer-motion";
 import { TextAnimate } from "@/components/ui/text-animate";
 import { MapPin, ArrowUpRight } from "lucide-react";
-import { profile } from "@/lib/seed-data";
+import { profile } from "@/data/profile";
 
 // Social link icons
 import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
