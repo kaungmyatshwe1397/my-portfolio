@@ -13,18 +13,21 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: "Kaung Myat Shwe | Full Stack Developer | kaungmyatshwe1397 | kaungmyatshwe1397.vercel.app",
+export const metadata: Metadata ={
+  title: "Kaung Myat Shwe | Full Stack Developer",
   description:
-    "Full Stack Developer specializing in web development with AI augementation , spec-driven-development and cloud infrastructure",
+    "Full Stack Developer specializing in web development with AI augmentation, spec-driven development and cloud infrastructure",
   keywords: ["developer", "portfolio", "full stack", "react", "next.js", "JavaScript"],
   authors: [{ name: "Kaung Myat Shwe" }],
+  verification: {
+    google: "lhTHhXs3jz9V9e9X-YSBrveUKu0i9i51kCIy_Ionw5k", 
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
     siteName: "Kaung Myat Shwe Portfolio",
     title: "Kaung Myat Shwe | Full Stack Developer",
-    description: "Full Stack Developer specializing in AI augementation and Cloud infrastructure",
+    description: "Full Stack Developer specializing in AI augmentation and Cloud infrastructure",
   },
 };
 
